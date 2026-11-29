@@ -1,0 +1,7 @@
+{
+  "name": "visual-thinker",
+  "description": "Turns articles, transcripts, notes and content ideas into explanatory visuals using documented visual-thinking methods (Roam, Butcher, Hagy, Urban, Zelazny, Knaflic and others).",
+  "version": "1.0.0",
+  "author": { "name": "Umme Habiba" },
+  "homepage": "https://github.com/ummeisbuilding/visual-thinker"
+}

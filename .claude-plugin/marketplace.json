@@ -1,0 +1,12 @@
+{
+  "name": "visual-thinker",
+  "description": "The visual-thinker skill by Umme Habiba",
+  "owner": { "name": "Umme Habiba" },
+  "plugins": [
+    {
+      "name": "visual-thinker",
+      "source": "./plugins/visual-thinker",
+      "description": "Turns content into explanatory visuals: contrast cards, Venns, matrices, visual analogies, annotated charts, carousels, dense infographics."
+    }
+  ]
+}
