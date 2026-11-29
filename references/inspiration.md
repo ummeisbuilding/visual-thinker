@@ -28,7 +28,7 @@ Pinterest shows a login popup to signed-out visitors, but every public board has
 2. Each `<item>` gives the pin link, the caption (often naming the creator) and a thumbnail like `https://i.pinimg.com/236x/....jpg`.
 3. Change `236x` to `736x` in the image link and open it. The full-size image loads with no login.
 4. Look at the newest pins first. If the board has grown past what the feed lists, open the board page too and compare counts. It's not yet known whether the feed caps the number of pins.
-5. If a browser can run code, `scripts/pinterest_feed.py` parses a saved feed into a list of full-size image links.
+5. `scripts/pinterest_feed.py` parses a saved feed into a list of full-size image links. Tested 29 Nov 2026: the shell can't reach pinterest.com (network allowlist) and WebFetch is refused (robots rules), so open the `.rss` URL in a browser first, read the items there (or save the page and pass the file to the script).
 
 The board must stay public. A secret board has no feed; in that case, use the user's signed-in Chrome if it's connected.
 
