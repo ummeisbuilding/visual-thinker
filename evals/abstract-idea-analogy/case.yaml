@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: abstract-idea-analogy
+expected_outcome: |
+  A visual analogy built with the procedure in analogies.md: relation stated as a verb, image schema named, several candidate source objects scored, one chosen and mapped part by part, with a caption.

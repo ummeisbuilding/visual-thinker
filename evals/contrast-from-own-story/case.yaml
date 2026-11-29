@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: contrast-from-own-story
+expected_outcome: |
+  One single-idea visual (likely an expectation-vs-reality contrast card) at 1080x1350, using only the numbers given (100 to 200 followers), with an action title, a caption and the filled output template.
